@@ -2,13 +2,13 @@
 
 **Présentateur :** Diego Ramírez
 
-**Date :** 24 mars 2024
+**Date :** 24 mars 2026
 
 > **NOTE** : c'est pas fait par l'IA, ce format s'apelle markdown et je l'utilise souvent dans mon boulot comme ingénieur des données (et du logiciel)
 
 ---
 
-## 1. Qu'est-ce qu'un casino ?
+## 1. Qu'est-ce un casino ?
 
 ![Photo : intérieur d'un casino](https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22121242/casino_royale_movie_screencaps.com_8493.jpg?q=50&fit=crop&w=825&dpr=1.5)
 

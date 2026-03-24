@@ -2,7 +2,7 @@
 
 **Présentateur :** Diego Ramírez
 
-**Date :** 24 mars 2024
+**Date :** 24 mars 2026
 
 ---
 
@@ -98,34 +98,3 @@
 | **Un résident** | Une personne qui habite dans un endroit |
 | **Un citoyen** | Une personne qui a la nationalité d'un pays |
 | **Un touriste** | Une personne qui visite un pays mais n'y habite pas |
-
----
-
-## 📚 Références
-
-<a name="réf-2"></a>**[²]** Mathématiques des jeux d'argent — Wikipédia → https://fr.wikipedia.org/wiki/Math%C3%A9matiques_des_jeux_d'argent
-
-<a name="réf-3"></a>**[³]** Roulette — Règles, La Partage — Wikipédia → https://fr.wikipedia.org/wiki/Roulette_(jeu_de_hasard)
-
-<a name="réf-4"></a>**[⁴]** Blackjack — Règles, stratégie — Wikipédia → https://fr.wikipedia.org/wiki/Blackjack_(jeu)
-
-<a name="réf-5"></a>**[⁵]** Baccara — Wikipédia → https://fr.wikipedia.org/wiki/Baccara_(jeu)
-
-<a name="réf-6"></a>**[⁶]** Loi n°1.103 du 12 juin 1987 — Gouvernement de Monaco → https://monservicepublic.gouv.mc/en/legislation/acts/act-no.-1.103-of-12-june-1987-pertaining-to-gambling
-
-<a name="réf-7"></a>**[⁷]** Restrictions casinos Monaco — Monaco Addict → https://monaco-addict.com/2024/08/06/the-intricate-world-of-casino-restrictions-in-monaco/
-
-<a name="réf-8"></a>**[⁸]** Casino de Monte-Carlo — Wikipédia → https://fr.wikipedia.org/wiki/Casino_de_Monte-Carlo
-
-<a name="réf-9"></a>**[⁹]** Art. L320-1 à L320-18 — Code de la Sécurité Intérieure — Légifrance → https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025503132/LEGISCTA000039168196/
-
-<a name="réf-10"></a>**[¹⁰]** Art. D320-9 et D320-10 — Interdictions publicitaires — Légifrance → https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025503132/LEGISCTA000042501537/2021-07-01
-
-<a name="réf-11"></a>**[¹¹]** Décret n°2020-1349 — Régulation ANJ — Légifrance → https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042500096
-
-<a name="réf-12"></a>**[¹²]** Art. L324-8-1 — Sanctions — Légifrance → https://www.legifrance.gouv.fr/codes/id/LEGISCTA000039170417/2020-01-01
-
-<a name="réf-13"></a>**[¹³]** Lignes directrices publicité — ANJ (site officiel) → https://anj.fr/lignes-directrices
-
----
-*Présentation par [Votre Prénom Nom] — [Date]*
